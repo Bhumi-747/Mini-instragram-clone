@@ -1,0 +1,5 @@
+{
+    "name": "InstaClone Mini",
+    "description": "A fully functional Instagram mini-clone with simulated backend logic for Feed, Auth, Likes, Comments, and Followers.",
+    "requestFramePermissions": []
+}
